@@ -14,6 +14,9 @@ Technical workspace covering offensive and defensive cybersecurity. It brings to
 
 ## Repository map
 
+- [Resources.md](Resources.md): consolidated catalogue of training, labs, tools, DFIR, OSINT, cloud security and references.
+
+
 ### Reconnaissance and network analysis
 
 - `AutoNmap.py`, `NmapAutoZya.py`, `NmapAutoZya1.1.sh`
